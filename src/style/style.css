@@ -1,0 +1,64 @@
+* {
+    font-family: "Nata Sans", sans-serif;
+}
+
+/* Header */
+.header {
+    padding: 20px 0;
+}
+
+.logo {
+    display: block;
+    margin: 0 auto;
+}
+
+.text-header {
+    text-align: center;
+    font-weight: 500;
+}
+
+/* Header */
+.professores {
+    background-color: #F5F5F5;
+    padding: 100px 0;
+}
+
+.prof {
+    max-width: 350px;
+    margin: 0 auto 50px auto;
+    text-align: center;
+}
+
+.img-prof {
+    width: 100%;
+    border-radius: 10%;
+}
+
+.nome-prof {
+    font-weight: bold;
+    font-size: 15px;
+    margin-top: 24px;
+    margin-bottom: 0;
+}
+
+.valor-prof {
+    color: #2b1460;
+    font-size: 14px;
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 24px;
+}
+
+.desc-prof {
+    font-size: 14px;
+    margin-top: 0;
+    margin-bottom: 36px;
+}
+
+.btn-prof {
+    text-decoration: none;
+    color: white;
+    background-color: #2b1460;
+    padding: 16px 44px;
+    font-weight: 900;
+}
